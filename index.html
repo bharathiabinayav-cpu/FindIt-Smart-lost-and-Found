@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindIt - Lost and Found Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>FindIt</h1>
+        <p>Smart Lost and Found Platform</p>
+    </header>
+
+    <nav>
+        
+        <a href="#home">Home</a>
+        <a href="#reportArea">Report Item</a>
+        <a href="#recent">Recent Reports</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="home">
+        <h2>Welcome to FindIt!</h2>
+        <p id="currentDateTime"></p>
+        <p>Lost something? Found something?</p>
+        <p>FindIt helps people reconnect with their lost belongings.</p>
+
+        <button onclick="showForm('Lost')">
+            Report Lost Item
+        </button>
+
+        <button onclick="showForm('Found')">
+            Report Found Item
+        </button>
+    </section>
+
+    <section id="reportArea">
+        <div id="formArea"></div>
+    </section>
+
+<section id="dashboard">
+    <h2>FindIt Dashboard</h2>
+
+    <div class="stats">
+        <div class="stat-card">
+            <h3>Total Lost Items</h3>
+            <p id="lostCount">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Total Found Items</h3>
+            <p id="foundCount">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Returned Items</h3>
+            <p id="returnedCount">0</p>
+        </div>
+    </div>
+</section>
+
+    <section id="recent">
+        <h2>Recent Reports</h2>
+
+        <input type="text" id="searchBox"
+            placeholder="Search for an item..."
+            oninput="searchItems()">
+
+        <br><br>
+
+        <button onclick="displayReports('All')">All Items</button>
+        <button onclick="displayReports('Lost')">Lost Items</button>
+        <button onclick="displayReports('Found')">Found Items</button>
+
+        <div id="reportList"></div>
+    </section>
+
+<section id="about">
+    <h2>About FindIt</h2>
+    <p>
+        FindIt is a smart Lost and Found platform designed
+        to help students report lost belongings and find
+        items that have been misplaced inside the college campus.
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Have questions about a lost or found item?</p>
+    <p>Email: findit.support@example.com</p>
+    <p>Location: College Campus</p>
+</section>
+
+
+    <footer>
+        <p>© 2026 FindIt | Smart Lost and Found Platform</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
